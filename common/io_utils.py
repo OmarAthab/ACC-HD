@@ -2,8 +2,7 @@
 io_utils.py
 ===========
 Small helpers to save and load data and results, so every module uses the same
-file formats and folders. Keeping this in one place means a beginner can find
-"where do files get written?" in a single spot.
+file formats and folders. All output locations are defined in this one module.
 
 - Arrays (the dataset) are saved as compressed .npz files.
 - Tables of results are saved as .csv (open in Excel) and .json.

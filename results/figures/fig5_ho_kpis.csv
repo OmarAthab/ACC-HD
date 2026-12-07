@@ -1,0 +1,16 @@
+method,metric,value
+ACC-HD,rlf_per_ue,3.45714
+Softmax,rlf_per_ue,2.94286
+B2 DDQN,rlf_per_ue,4.75714
+B3 Di-HO,rlf_per_ue,21.6714
+B0 A3,rlf_per_ue,3.82857
+ACC-HD,mean_hit_ms,53.8699
+Softmax,mean_hit_ms,56.0036
+B2 DDQN,mean_hit_ms,53.1034
+B3 Di-HO,mean_hit_ms,46.1957
+B0 A3,mean_hit_ms,55.5587
+ACC-HD,hof_rate,0.0997443
+Softmax,hof_rate,0.112978
+B2 DDQN,hof_rate,0.0661934
+B3 Di-HO,hof_rate,11.2058
+B0 A3,hof_rate,0.0

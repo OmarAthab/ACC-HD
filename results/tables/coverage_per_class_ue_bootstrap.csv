@@ -1,0 +1,85 @@
+scenario,method,class,target,coverage_pooled,boot_ci_lo,boot_ci_hi,n_test_ue_total,n_test_ue_per_seed_min,n_seeds,target_inside_ci
+source,static per-class (paper),URLLC,0.98,0.979934,0.97685,0.982949,24,3,5,True
+source,static per-class (paper),eMBB,0.95,0.955995,0.950288,0.961595,25,4,5,False
+source,static per-class (paper),mMTC,0.9,0.891573,0.87958,0.902928,21,4,5,True
+source,static pooled calibration,URLLC,0.98,0.980939,0.97812,0.983869,24,3,5,True
+source,static pooled calibration,eMBB,0.95,0.955553,0.949792,0.961287,25,4,5,True
+source,static pooled calibration,mMTC,0.9,0.897299,0.885641,0.908366,21,4,5,True
+source,"ACI previous config (gamma 0.02, w 200, no delay, calibration-initialised)",URLLC,0.98,0.976208,0.975469,0.976948,24,3,5,False
+source,"ACI previous config (gamma 0.02, w 200, no delay, calibration-initialised)",eMBB,0.95,0.947475,0.946805,0.948118,25,4,5,False
+source,"ACI previous config (gamma 0.02, w 200, no delay, calibration-initialised)",mMTC,0.9,0.899244,0.898431,0.900041,21,4,5,True
+source,"online, selected, delayed",URLLC,0.98,0.978706,0.975258,0.982154,24,3,5,True
+source,"online, selected, delayed",eMBB,0.95,0.949632,0.942905,0.956772,25,4,5,True
+source,"online, selected, delayed",mMTC,0.9,0.899563,0.887506,0.910615,21,4,5,True
+source,"ACI gamma 0.01, w 200, delayed",URLLC,0.98,0.970711,0.966719,0.974436,24,3,5,False
+source,"ACI gamma 0.01, w 200, delayed",eMBB,0.95,0.943925,0.936731,0.951254,25,4,5,True
+source,"ACI gamma 0.01, w 200, delayed",mMTC,0.9,0.896884,0.883965,0.909627,21,4,5,True
+source,"ACI gamma 0 (window recalibration only), selected window, delayed",URLLC,0.98,0.97819,0.974561,0.981819,24,3,5,True
+source,"ACI gamma 0 (window recalibration only), selected window, delayed",eMBB,0.95,0.946698,0.938915,0.95424,25,4,5,True
+source,"ACI gamma 0 (window recalibration only), selected window, delayed",mMTC,0.9,0.895066,0.882786,0.907139,21,4,5,True
+source,"DtACI, w 200, delayed",URLLC,0.98,0.977701,0.974813,0.980381,24,3,5,True
+source,"DtACI, w 200, delayed",eMBB,0.95,0.94572,0.939088,0.952794,25,4,5,True
+source,"DtACI, w 200, delayed",mMTC,0.9,0.89615,0.883248,0.908,21,4,5,True
+vehicular_fast,static per-class (paper),URLLC,0.98,0.967024,0.965552,0.968512,43,6,5,False
+vehicular_fast,static per-class (paper),eMBB,0.95,0.934281,0.931505,0.937023,59,10,5,False
+vehicular_fast,static per-class (paper),mMTC,0.9,0.864855,0.859573,0.870416,48,7,5,False
+vehicular_fast,static pooled calibration,URLLC,0.98,0.967609,0.966089,0.969244,43,6,5,False
+vehicular_fast,static pooled calibration,eMBB,0.95,0.934394,0.931578,0.937096,59,10,5,False
+vehicular_fast,static pooled calibration,mMTC,0.9,0.872593,0.867087,0.878195,48,7,5,False
+vehicular_fast,"ACI previous config (gamma 0.02, w 200, no delay, calibration-initialised)",URLLC,0.98,0.978076,0.977795,0.978364,43,6,5,False
+vehicular_fast,"ACI previous config (gamma 0.02, w 200, no delay, calibration-initialised)",eMBB,0.95,0.949363,0.949107,0.949612,59,10,5,False
+vehicular_fast,"ACI previous config (gamma 0.02, w 200, no delay, calibration-initialised)",mMTC,0.9,0.899657,0.899113,0.900208,48,7,5,True
+vehicular_fast,"online, selected, delayed",URLLC,0.98,0.978364,0.976986,0.979657,43,6,5,False
+vehicular_fast,"online, selected, delayed",eMBB,0.95,0.94934,0.946761,0.951815,59,10,5,True
+vehicular_fast,"online, selected, delayed",mMTC,0.9,0.899866,0.895553,0.904129,48,7,5,True
+vehicular_fast,"ACI gamma 0.01, w 200, delayed",URLLC,0.98,0.970794,0.969119,0.972359,43,6,5,False
+vehicular_fast,"ACI gamma 0.01, w 200, delayed",eMBB,0.95,0.941518,0.938737,0.944203,59,10,5,False
+vehicular_fast,"ACI gamma 0.01, w 200, delayed",mMTC,0.9,0.895959,0.891486,0.900739,48,7,5,True
+vehicular_fast,"ACI gamma 0 (window recalibration only), selected window, delayed",URLLC,0.98,0.978465,0.977149,0.979743,43,6,5,False
+vehicular_fast,"ACI gamma 0 (window recalibration only), selected window, delayed",eMBB,0.95,0.94854,0.946064,0.950912,59,10,5,True
+vehicular_fast,"ACI gamma 0 (window recalibration only), selected window, delayed",mMTC,0.9,0.896831,0.89261,0.901003,48,7,5,True
+vehicular_fast,"DtACI, w 200, delayed",URLLC,0.98,0.977757,0.97644,0.978987,43,6,5,False
+vehicular_fast,"DtACI, w 200, delayed",eMBB,0.95,0.947478,0.944986,0.949908,59,10,5,False
+vehicular_fast,"DtACI, w 200, delayed",mMTC,0.9,0.89741,0.893112,0.901841,48,7,5,True
+high_blockage,static per-class (paper),URLLC,0.98,0.981143,0.979339,0.982921,52,9,5,True
+high_blockage,static per-class (paper),eMBB,0.95,0.954492,0.950391,0.958498,53,8,5,False
+high_blockage,static per-class (paper),mMTC,0.9,0.898087,0.889618,0.906319,45,6,5,True
+high_blockage,static pooled calibration,URLLC,0.98,0.981136,0.979275,0.983088,52,9,5,True
+high_blockage,static pooled calibration,eMBB,0.95,0.953778,0.949481,0.957968,53,8,5,True
+high_blockage,static pooled calibration,mMTC,0.9,0.90198,0.894016,0.909898,45,6,5,True
+high_blockage,"ACI previous config (gamma 0.02, w 200, no delay, calibration-initialised)",URLLC,0.98,0.976428,0.975926,0.976924,52,9,5,False
+high_blockage,"ACI previous config (gamma 0.02, w 200, no delay, calibration-initialised)",eMBB,0.95,0.947857,0.947377,0.948344,53,8,5,False
+high_blockage,"ACI previous config (gamma 0.02, w 200, no delay, calibration-initialised)",mMTC,0.9,0.898675,0.898169,0.899167,45,6,5,False
+high_blockage,"online, selected, delayed",URLLC,0.98,0.978335,0.976171,0.980473,52,9,5,True
+high_blockage,"online, selected, delayed",eMBB,0.95,0.949532,0.945096,0.95381,53,8,5,True
+high_blockage,"online, selected, delayed",mMTC,0.9,0.89997,0.892141,0.908261,45,6,5,True
+high_blockage,"ACI gamma 0.01, w 200, delayed",URLLC,0.98,0.971444,0.968655,0.974149,52,9,5,False
+high_blockage,"ACI gamma 0.01, w 200, delayed",eMBB,0.95,0.942537,0.937798,0.947232,53,8,5,False
+high_blockage,"ACI gamma 0.01, w 200, delayed",mMTC,0.9,0.896554,0.888195,0.904273,45,6,5,True
+high_blockage,"ACI gamma 0 (window recalibration only), selected window, delayed",URLLC,0.98,0.978554,0.97637,0.980686,52,9,5,True
+high_blockage,"ACI gamma 0 (window recalibration only), selected window, delayed",eMBB,0.95,0.948192,0.943567,0.952634,53,8,5,True
+high_blockage,"ACI gamma 0 (window recalibration only), selected window, delayed",mMTC,0.9,0.896078,0.887481,0.904109,45,6,5,True
+high_blockage,"DtACI, w 200, delayed",URLLC,0.98,0.978419,0.976319,0.980409,52,9,5,True
+high_blockage,"DtACI, w 200, delayed",eMBB,0.95,0.947238,0.942537,0.951598,53,8,5,True
+high_blockage,"DtACI, w 200, delayed",mMTC,0.9,0.896532,0.887971,0.904932,45,6,5,True
+non_stationary,static per-class (paper),URLLC,0.98,0.971534,0.969705,0.973356,50,8,5,False
+non_stationary,static per-class (paper),eMBB,0.95,0.941053,0.93822,0.943789,59,10,5,False
+non_stationary,static per-class (paper),mMTC,0.9,0.879723,0.872355,0.886364,41,6,5,False
+non_stationary,static pooled calibration,URLLC,0.98,0.97211,0.970321,0.973738,50,8,5,False
+non_stationary,static pooled calibration,eMBB,0.95,0.94057,0.937845,0.943289,59,10,5,False
+non_stationary,static pooled calibration,mMTC,0.9,0.888316,0.881331,0.895106,41,6,5,False
+non_stationary,"ACI previous config (gamma 0.02, w 200, no delay, calibration-initialised)",URLLC,0.98,0.977756,0.977455,0.978051,50,8,5,False
+non_stationary,"ACI previous config (gamma 0.02, w 200, no delay, calibration-initialised)",eMBB,0.95,0.948789,0.948386,0.949164,59,10,5,False
+non_stationary,"ACI previous config (gamma 0.02, w 200, no delay, calibration-initialised)",mMTC,0.9,0.899384,0.898731,0.900046,41,6,5,True
+non_stationary,"online, selected, delayed",URLLC,0.98,0.9785,0.977173,0.97986,50,8,5,False
+non_stationary,"online, selected, delayed",eMBB,0.95,0.949493,0.946553,0.952298,59,10,5,True
+non_stationary,"online, selected, delayed",mMTC,0.9,0.900152,0.893969,0.906082,41,6,5,True
+non_stationary,"ACI gamma 0.01, w 200, delayed",URLLC,0.98,0.97061,0.969075,0.97215,50,8,5,False
+non_stationary,"ACI gamma 0.01, w 200, delayed",eMBB,0.95,0.942239,0.939105,0.945339,59,10,5,False
+non_stationary,"ACI gamma 0.01, w 200, delayed",mMTC,0.9,0.896803,0.890954,0.902807,41,6,5,True
+non_stationary,"ACI gamma 0 (window recalibration only), selected window, delayed",URLLC,0.98,0.978707,0.977321,0.980101,50,8,5,True
+non_stationary,"ACI gamma 0 (window recalibration only), selected window, delayed",eMBB,0.95,0.947938,0.944941,0.950725,59,10,5,True
+non_stationary,"ACI gamma 0 (window recalibration only), selected window, delayed",mMTC,0.9,0.896803,0.890446,0.903044,41,6,5,True
+non_stationary,"DtACI, w 200, delayed",URLLC,0.98,0.977703,0.976443,0.979002,50,8,5,False
+non_stationary,"DtACI, w 200, delayed",eMBB,0.95,0.947478,0.944566,0.95035,59,10,5,True
+non_stationary,"DtACI, w 200, delayed",mMTC,0.9,0.897424,0.891229,0.90382,41,6,5,True

@@ -40,7 +40,7 @@ def main():
     d = np.load(npz)
     sinr, serv, ue = d["ho_sinr"], d["ho_serv"], d["ho_ue"]
     conf = d["ho_conf"] if "ho_conf" in d.files else None
-    sets = d["coca_sets"] if "coca_sets" in d.files else None      # proposed CHO candidate list
+    sets = d["acc_sets"] if "acc_sets" in d.files else None      # proposed CHO candidate list
     ytrue = d["y_test"] if "y_test" in d.files else None
 
     rows = []

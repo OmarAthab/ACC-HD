@@ -24,8 +24,7 @@ predictive-handover studies:
   Handover Success Rate
       Among committed handovers, fraction to the correct target.
 
-These are computed the SAME way for every method, so the comparison is fair.
-The exact definitions go into Section 5 of the paper.
+These are computed the same way for every method.
 """
 
 import numpy as np

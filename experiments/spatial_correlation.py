@@ -74,7 +74,7 @@ def main():
     if not FIG.exists():
         raise SystemExit(f"missing {FIG} — run experiments/run_all.py first.")
     d = load_arrays(FIG)
-    probs = d["ho_pred_proposed"] if "ho_pred_proposed" in d else d["coca_probs"]
+    probs = d["ho_pred_proposed"] if "ho_pred_proposed" in d else d["acc_probs"]
     y = d["y_test"]; ue = d["ho_ue"]; serv = d["ho_serv"]
     s = _scores(probs, y)
 
@@ -97,7 +97,7 @@ def main():
     print("\nVerdict:",
           "scores are close to exchangeable; reported marginal coverage is not"
           " materially inflated." if exchangeable else
-          "non-negligible dependence detected; state this limitation explicitly."
+          "non-negligible dependence detected."
           " ACI (which does not require exchangeability) is the mitigation.")
     print(f"Saved -> {OUT / 'spatial_correlation.csv'}")
 

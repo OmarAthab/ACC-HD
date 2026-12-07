@@ -27,9 +27,12 @@ def split_conformal_qhat(probs_calib, labels_calib, alpha) -> float:
     probs_calib = np.asarray(probs_calib); labels_calib = np.asarray(labels_calib)
     s = 1.0 - probs_calib[np.arange(len(labels_calib)), labels_calib]
     n = len(s)
-    # finite-sample correction so coverage >= 1 - alpha
-    level = min(1.0, np.ceil((n + 1) * (1 - alpha)) / n)
-    return float(np.quantile(s, level, method="higher"))
+    # finite-sample split-conformal threshold: the k-th smallest score,
+    # k = ceil((n + 1)(1 - alpha)); q = +inf (full set) when k > n.
+    k = int(np.ceil((n + 1) * (1.0 - alpha)))
+    if n == 0 or k > n:
+        return float("inf")
+    return float(np.partition(s, k - 1)[k - 1])
 
 
 def prediction_sets(probs, qhat):

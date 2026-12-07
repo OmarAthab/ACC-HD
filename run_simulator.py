@@ -1,12 +1,10 @@
 """
-run_simulator.py  —  RUN THIS FIRST
-===================================
+run_simulator.py
+================
 Builds the whole 5G-Advanced handover dataset and saves it under results/dataset/.
-You will see progress lines while it runs (percentage + estimated time left).
+Progress (percentage and estimated time left) is printed while it runs.
 
-How to run in PyCharm:
-  right-click this file -> Run 'run_simulator'
-or from the Terminal tab:
+Usage:
   python run_simulator.py
 
 Nothing here needs the internet or a GPU. Batch 1 uses only numpy/pandas/matplotlib.

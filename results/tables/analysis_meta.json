@@ -1,0 +1,81 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "delay": 5,
+  "late_fail": false,
+  "exec_delay": 0,
+  "acc_ho_per_ue_val": 49.62222222222222,
+  "acc_mean_prepared_val": 1.8627848758179588,
+  "selected": {
+    "0": [
+      "aci",
+      0.005,
+      1000
+    ],
+    "1": [
+      "aci",
+      0.005,
+      1000
+    ],
+    "2": [
+      "aci",
+      0.005,
+      1000
+    ],
+    "3": [
+      "aci",
+      0.005,
+      1000
+    ],
+    "4": [
+      "aci",
+      0.005,
+      1000
+    ]
+  },
+  "thresholds": {
+    "0": {
+      "theta_high": 0.9428841173648834,
+      "theta_low": 0.8759765863418579,
+      "ho_max_set": 1,
+      "kappa": 2
+    },
+    "1": {
+      "theta_high": 0.9389840662479401,
+      "theta_low": 0.8600088834762574,
+      "ho_max_set": 1,
+      "kappa": 2
+    },
+    "2": {
+      "theta_high": 0.9412087976932526,
+      "theta_low": 0.8663031697273255,
+      "ho_max_set": 1,
+      "kappa": 2
+    },
+    "3": {
+      "theta_high": 0.9280577957630157,
+      "theta_low": 0.8536230087280274,
+      "ho_max_set": 1,
+      "kappa": 2
+    },
+    "4": {
+      "theta_high": 0.9362688541412354,
+      "theta_low": 0.8631319761276245,
+      "ho_max_set": 1,
+      "kappa": 2
+    }
+  },
+  "signalling_model": {
+    "prep_per_cell": 2,
+    "config": 1,
+    "exec": 6,
+    "cancel_per_cell": 1
+  },
+  "quick": false,
+  "minutes": 26.755638345082602
+}

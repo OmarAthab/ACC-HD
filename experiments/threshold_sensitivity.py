@@ -7,8 +7,7 @@ Shows the confidence-aware policy is insensitive to its three hand-tuned knobs
 DROP-IN REPLACEMENT for experiments/threshold_sensitivity.py (repo v15).
 Note: the previous grid (theta_high in [0.45,0.65]) excluded the deployed
 operating point (theta_high=0.83, theta_low=0.76, eta=2, kappa=7). This version
-re-centres the grid on the DEPLOYED thresholds, matching paper Section 5.13
-(36 points), and appends the deployed operating point as a final labelled row so
+re-centres the grid on the deployed thresholds of that version (36 points) and appends the deployed operating point as a final labelled row so
 its HOF is traceable in the CSV.
 
 OFFLINE: reuses the proposed model's saved test predictions + conformal sets +
@@ -41,7 +40,7 @@ FIG = CFG.results_dir / "figure_data" / "figdata.npz"
 OUT = CFG.results_dir / "metrics"
 
 # grid centred on the DEPLOYED thresholds (theta_high=0.83, theta_low=0.76,
-# eta=2, kappa=7); 4 x 3 x 3 = 36 points, matching paper Section 5.13.
+# eta=2, kappa=7); 4 x 3 x 3 = 36 points (submitted-version thresholds).
 THETA_HIGH = [0.75, 0.80, 0.85, 0.90]
 THETA_LOW = [0.70, 0.75, 0.80]
 KAPPA = [5, 7, 9]
@@ -70,17 +69,17 @@ def main():
     if not FIG.exists():
         raise SystemExit(f"missing {FIG} — run experiments/run_all.py first.")
     d = load_arrays(FIG)
-    probs = d["ho_pred_proposed"] if "ho_pred_proposed" in d else d["coca_probs"]
-    sets = d["coca_sets"]; y = d["y_test"]
+    probs = d["ho_pred_proposed"] if "ho_pred_proposed" in d else d["acc_probs"]
+    sets = d["acc_sets"]; y = d["y_test"]
     sinr = d["ho_sinr"]; serv = d["ho_serv"]; ue = d["ho_ue"]
     conf = probs.max(1); ssize = sets.sum(1)
 
     rows = []
     for th in THETA_HIGH:
         for tl in THETA_LOW:
-            # full 4 x 3 x 3 = 36 factorial grid (paper Section 5.13); the few
+            # full 4 x 3 x 3 = 36 factorial grid; the few
             # theta_low >= theta_high corner configs are retained so the point
-            # count and the reported HOF/ping-pong ranges match the paper exactly.
+            # count stays 36.
             for kp in KAPPA:
                 commit, hof, ppr = _eval(conf, ssize, sinr, serv, ue, probs,
                                          sets, y, th, tl, kp, HO_MAX_SET)
@@ -109,7 +108,7 @@ def main():
     if hofs:
         print(f"\n36-point grid  HOF: min={min(hofs):.4f} max={max(hofs):.4f}  "
               f"ping-pong: min={min(pprs):.4f} max={max(pprs):.4f}")
-        print("A small spread => the policy's advantage is robust to the thresholds.")
+        print("Spread of HOF and ping-pong over the threshold grid.")
     print(f"Saved -> {OUT / 'threshold_sensitivity_centered36.csv'}")
 
 

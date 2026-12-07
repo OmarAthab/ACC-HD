@@ -27,10 +27,10 @@ actually triggered and completed in a 3GPP network:
   * CONDITIONAL HANDOVER WITH THE CONFORMAL SET (proposed only).  3GPP CHO
     prepares SEVERAL candidate cells and executes to whichever satisfies the
     execution condition.  When `cand_sets` is given, a committed handover prepares
-    every cell in that step's conformal set (which, by construction, contains the
-    true serving cell with probability >= 1-alpha) and completes to the realised
-    serving cell if it was prepared, else to the best prepared cell that becomes
-    servable.  It thus fails only if NO prepared cell becomes servable in the
+    every cell in that step's conformal set and executes towards the prepared cell
+    with the highest measured SINR at the first step of the arrival window at which a
+    prepared cell is servable (causal_landing; the realised future serving cell is
+    not used).  It thus fails only if NO prepared cell becomes servable in the
     window.  Baselines have no calibrated set, so they prepare a single target.
     The mean number of prepared cells (`mean_prepared`) is the CHO signalling
     overhead and is reported alongside, so the reliability gain is shown with its
@@ -47,9 +47,10 @@ actually triggered and completed in a 3GPP network:
     handover to a cell that is weak now but strong H steps later still succeeds
     (its target becomes servable inside the window), while a REACTIVE handover to
     the currently strongest cell also succeeds (it is servable immediately).  It
-    is measured identically for every method and is the true 3GPP HOF semantics
-    (target cannot sustain the link at execution).  The RLF path is likewise
-    fully physical.
+    is measured identically for every method.  It is a replay proxy for a
+    reconfiguration-with-sync (T304) failure: the UE cannot access any prepared
+    target within the window.  One servable step counts as success.  It is not the 3GPP classification into
+    too-late, too-early and wrong-cell handovers.  The RLF path is fully physical.
 
   * HANDOVER INTERRUPTION TIME (HIT) reflects timing.  A successful handover
     performed while the SOURCE link is still healthy (source SINR >= Q_out) is
@@ -92,8 +93,8 @@ def compute_ho_kpis(sinr_raw, serving_now, ue, scores, confident=None,
         The conformal prediction set per step (proposed method): a committed
         handover prepares all set members (CHO). None -> single-target handover.
     y_true : (N,) int or None
-        The realised serving cell H steps ahead; used only to land a CHO on the
-        cell the UE actually moves into when that cell was prepared and servable.
+        Ignored (kept for call compatibility). The landing cell is chosen causally,
+        see causal_landing().
     confident : (N,) bool or None
         Per-step commit permission (the proposed method's confidence gate: True
         where the policy allows a handover, False where it defers/HOLDs).
@@ -206,11 +207,9 @@ def compute_ho_kpis(sinr_raw, serving_now, ue, scores, confident=None,
                     # min time-of-stay: avoid landing on the just-left cell within T_crit
                     elig = [c for c in servable
                             if not (c == prev and steps_since_ho <= hx.tcrit_steps)] or servable
-                    if y_true is not None and int(y_true[i]) in elig:
-                        land = int(y_true[i])               # UE moves into its realised cell
-                    else:
-                        pool = [c for c in elig if c != prev] or elig
-                        land = max(pool, key=lambda c: float(np.max(sinr_raw[fut, c])))
+                    # causal execution: highest measured SINR among the prepared,
+                    # eligible cells at the execution step (y_true is not used)
+                    land = causal_landing(sinr_raw, fut, elig, hx.q_out_sinr_db)
                     # make-before-break (LTM) if the source is still comfortable at
                     # execution (proactive), else a late/reactive L3-style handover.
                     hit_sum += (hx.hit_ltm_ms if s_src >= hx.proactive_margin_db
@@ -244,3 +243,20 @@ def compute_ho_kpis(sinr_raw, serving_now, ue, scores, confident=None,
         "ho_per_ue": total_ho / max(1, n_ue),               # committed handovers per UE
         "mean_prepared": total_prep / tho,                  # avg prepared candidates (CHO overhead)
     }
+
+
+def causal_landing(sinr_raw, fut, elig, q_out):
+    """Cell a CHO execution lands on, using only measurements available at execution.
+
+    Execution happens at the first step t of the arrival window `fut` at which at least
+    one eligible prepared cell is servable (SINR >= Q_out); the UE executes towards the
+    eligible prepared cell with the highest measured SINR at t (the CHO execution
+    condition evaluated on the prepared candidates, TS 38.300 9.2.3.4). Earlier versions
+    landed on the realised future serving cell (the label) whenever it was prepared,
+    which uses information not available to the UE; this rule replaces that.
+    """
+    for t in fut:
+        ok = [c for c in elig if float(sinr_raw[t, c]) >= q_out]
+        if ok:
+            return max(ok, key=lambda c: float(sinr_raw[t, c]))
+    return max(elig, key=lambda c: float(np.max(sinr_raw[fut, c])))

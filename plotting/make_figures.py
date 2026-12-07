@@ -134,23 +134,23 @@ def make_all_figures():
 
     def _loss():
         f, ax = plt.subplots(figsize=(4, 3))
-        ax.plot(np.arange(1, len(fig["coca_loss"]) + 1), fig["coca_loss"],
+        ax.plot(np.arange(1, len(fig["train_loss"]) + 1), fig["train_loss"],
                 color=PALETTE[0], marker="o", ms=3)
         ax.set_xlabel("epoch"); ax.set_ylabel("training loss")
         ax.set_title("ACC-HD training convergence"); ax.grid(alpha=0.3)
         _save(f, "fig_loss_convergence.png")
-    if "coca_loss" in fig:
+    if "train_loss" in fig:
         _try("loss", _loss)
 
     def _rel():
-        xs, ys, _ = reliability_curve(fig["coca_probs"], fig["y_test"])
+        xs, ys, _ = reliability_curve(fig["acc_probs"], fig["y_test"])
         f, ax = plt.subplots(figsize=(4, 4))
         ax.plot([0, 1], [0, 1], "--", color="gray", label="perfect")
         ax.plot(xs, ys, marker="o", color=PALETTE[2], label="ACC-HD")
         ax.set_xlabel("confidence"); ax.set_ylabel("accuracy")
         ax.set_title("Reliability diagram"); ax.legend(); ax.grid(alpha=0.3)
         _save(f, "fig_reliability.png")
-    if "coca_probs" in fig:
+    if "acc_probs" in fig:
         _try("reliability", _rel)
 
     def _ece_bar():

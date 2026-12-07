@@ -1,16 +1,14 @@
 """
-coca_hd.py
-==========
-Assembles the PROPOSED method: ACC-HD
-(Conformal-Calibrated Handover Decisions).
+evidential_gru.py
+=================
+GRU backbone + evidential (Dirichlet) head: the "Evidential head (ablation)"
+comparator of Table 4. It is NOT the proposed method; ACC-HD uses the shared
+cross-entropy GRU (baselines/uq_baselines.py) with the calibration guard,
+per-class conformal sets and the decision policy.
 
-It wires together the pieces from the other files:
-  backbone (GRU) + evidential head  ->  calibrated probabilities
-  -> per-service-class conformal prediction sets (with risk control)
-  -> confidence-aware policy (HO / HOLD / CHO)
-
-This file only BUILDS the model and its loss; training and evaluation are run by
-experiments/run_all.py so that every method goes through the same procedure.
+This file only builds the model and its loss; training and evaluation run through
+the same procedure as every other method (experiments/run_all.py,
+experiments/revision_table4.py).
 """
 
 import torch.nn as nn
@@ -19,7 +17,7 @@ from models.backbone import GRUBackbone
 from models.heads import EvidentialHead, edl_loss
 
 
-class CoCAModel(nn.Module):
+class EvidentialGRU(nn.Module):
     """GRU backbone + evidential head. Forward returns Dirichlet alpha."""
 
     def __init__(self, num_features, num_classes, hidden_size=64, dropout=0.2):
@@ -31,12 +29,12 @@ class CoCAModel(nn.Module):
         return self.head(self.backbone(x))        # alpha (batch, num_classes)
 
 
-def build_coca(num_features, num_classes, hidden_size=64, dropout=0.2):
-    """Return (model, loss_fn, edl_flag) for the proposed method.
+def build_evidential(num_features, num_classes, hidden_size=64, dropout=0.2):
+    """Return (model, loss_fn, edl_flag) for the evidential ablation.
 
     loss_fn(alpha, target, epoch) -> scalar (edl_loss handles KL annealing).
     """
-    model = CoCAModel(num_features, num_classes, hidden_size, dropout)
+    model = EvidentialGRU(num_features, num_classes, hidden_size, dropout)
 
     def loss_fn(alpha, target, epoch):
         return edl_loss(alpha, target, epoch)

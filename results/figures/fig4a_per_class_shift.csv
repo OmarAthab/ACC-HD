@@ -1,0 +1,13 @@
+class,scenario,static,online_delayed
+URLLC,source,0.981364,0.978751
+URLLC,vehicular_fast,0.967166,0.978376
+URLLC,high_blockage,0.980699,0.978323
+URLLC,non_stationary,0.971951,0.978463
+eMBB,source,0.956384,0.949689
+eMBB,vehicular_fast,0.933808,0.949414
+eMBB,high_blockage,0.955413,0.949563
+eMBB,non_stationary,0.941085,0.949483
+mMTC,source,0.891283,0.899568
+mMTC,vehicular_fast,0.867303,0.89987
+mMTC,high_blockage,0.894523,0.899974
+mMTC,non_stationary,0.881245,0.900159

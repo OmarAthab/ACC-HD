@@ -1,0 +1,181 @@
+seed,scenario,class,target,list,coverage,mean_size
+0,source,URLLC,0.98,ACC-HD conformal list,0.978901540522438,1.720428667113195
+0,source,URLLC,0.98,Strongest-m by RSRP (size-matched),0.9164099129269926,1.720830542531815
+0,source,URLLC,0.98,Model top-k (size-matched),0.959879437374414,1.7168787675820496
+0,source,eMBB,0.95,ACC-HD conformal list,0.9495646349631615,1.134494306764903
+0,source,eMBB,0.95,Strongest-m by RSRP (size-matched),0.874146014735432,1.1367046215673142
+0,source,eMBB,0.95,Model top-k (size-matched),0.9364367046215674,1.1264567983924982
+0,source,mMTC,0.9,ACC-HD conformal list,0.8989450770261219,0.9866878767582049
+0,source,mMTC,0.9,Strongest-m by RSRP (size-matched),0.8545713328868051,1.0
+0,source,mMTC,0.9,Model top-k (size-matched),0.9282484929671801,1.0
+0,vehicular_fast,URLLC,0.98,ACC-HD conformal list,0.9787899084617102,2.269535610627372
+0,vehicular_fast,URLLC,0.98,Strongest-m by RSRP (size-matched),0.9553471757088636,2.264902880107167
+0,vehicular_fast,URLLC,0.98,Model top-k (size-matched),0.9783433802187989,2.268419290020094
+0,vehicular_fast,eMBB,0.95,ACC-HD conformal list,0.9485515740120563,1.5085817146684528
+0,vehicular_fast,eMBB,0.95,Strongest-m by RSRP (size-matched),0.8861352980576022,1.508414266577361
+0,vehicular_fast,eMBB,0.95,Model top-k (size-matched),0.9310741795043537,1.5061118553248494
+0,vehicular_fast,mMTC,0.9,ACC-HD conformal list,0.9000753516409913,1.1062458137977227
+0,vehicular_fast,mMTC,0.9,Strongest-m by RSRP (size-matched),0.8367381111855325,1.109552913596785
+0,vehicular_fast,mMTC,0.9,Model top-k (size-matched),0.8868888144675151,1.1082970529135967
+0,high_blockage,URLLC,0.98,ACC-HD conformal list,0.978231748158071,1.755581603036392
+0,high_blockage,URLLC,0.98,Strongest-m by RSRP (size-matched),0.9115036838580041,1.7550513507479348
+0,high_blockage,URLLC,0.98,Model top-k (size-matched),0.9585007814244251,1.7504744362580933
+0,high_blockage,eMBB,0.95,ACC-HD conformal list,0.9496399866041527,1.21554755525787
+0,high_blockage,eMBB,0.95,Strongest-m by RSRP (size-matched),0.8415103817816477,1.217012726054923
+0,high_blockage,eMBB,0.95,Model top-k (size-matched),0.9263647019423978,1.2116962491627596
+0,high_blockage,mMTC,0.9,ACC-HD conformal list,0.9000334896182184,0.9720361687876758
+0,high_blockage,mMTC,0.9,Strongest-m by RSRP (size-matched),0.8536168787675821,1.0
+0,high_blockage,mMTC,0.9,Model top-k (size-matched),0.9283322170127261,1.0
+0,non_stationary,URLLC,0.98,ACC-HD conformal list,0.9783433802187989,2.0329314579147133
+0,non_stationary,URLLC,0.98,Strongest-m by RSRP (size-matched),0.9449653940611744,2.0326709831063483
+0,non_stationary,URLLC,0.98,Model top-k (size-matched),0.9727989878693161,2.032298876237255
+0,non_stationary,eMBB,0.95,ACC-HD conformal list,0.9495311453449431,1.3719022103148024
+0,non_stationary,eMBB,0.95,Strongest-m by RSRP (size-matched),0.8697253851306095,1.3729403884795712
+0,non_stationary,eMBB,0.95,Model top-k (size-matched),0.9255190890823844,1.370629604822505
+0,non_stationary,mMTC,0.9,ACC-HD conformal list,0.8997747062047129,1.0499299762528163
+0,non_stationary,mMTC,0.9,Strongest-m by RSRP (size-matched),0.8253668635450283,1.0485599464166109
+0,non_stationary,mMTC,0.9,Model top-k (size-matched),0.9007793947512635,1.050569323509712
+1,source,URLLC,0.98,ACC-HD conformal list,0.9785108283098906,1.7388926099575799
+1,source,URLLC,0.98,Strongest-m by RSRP (size-matched),0.9097454789015406,1.7403996427774058
+1,source,URLLC,0.98,Model top-k (size-matched),0.9542866711319491,1.7353762000446529
+1,source,eMBB,0.95,ACC-HD conformal list,0.9498492967180174,1.2989785666443403
+1,source,eMBB,0.95,Strongest-m by RSRP (size-matched),0.8677997320830543,1.2995646349631613
+1,source,eMBB,0.95,Model top-k (size-matched),0.9264065639651708,1.2965505693235098
+1,source,mMTC,0.9,ACC-HD conformal list,0.8990288010716678,1.0375083724045546
+1,source,mMTC,0.9,Strongest-m by RSRP (size-matched),0.8241795043536504,1.035917615539183
+1,source,mMTC,0.9,Model top-k (size-matched),0.9057267247153382,1.0353315472203617
+1,vehicular_fast,URLLC,0.98,ACC-HD conformal list,0.9789319856299092,2.396608415027705
+1,vehicular_fast,URLLC,0.98,Strongest-m by RSRP (size-matched),0.9546672349753395,2.3969128661024173
+1,vehicular_fast,URLLC,0.98,Model top-k (size-matched),0.9751263471960055,2.3974304329294283
+1,vehicular_fast,eMBB,0.95,ACC-HD conformal list,0.9497655726724715,1.460817146684528
+1,vehicular_fast,eMBB,0.95,Strongest-m by RSRP (size-matched),0.8786001339584729,1.4562960482250502
+1,vehicular_fast,eMBB,0.95,Model top-k (size-matched),0.9243692788568877,1.462770707747265
+1,vehicular_fast,mMTC,0.9,ACC-HD conformal list,0.8997703569036456,1.0258348483398718
+1,vehicular_fast,mMTC,0.9,Strongest-m by RSRP (size-matched),0.8531241029566549,1.0254042675342072
+1,vehicular_fast,mMTC,0.9,Model top-k (size-matched),0.9024016840493733,1.024256052052435
+1,high_blockage,URLLC,0.98,ACC-HD conformal list,0.9783322170127261,1.9161754855994642
+1,high_blockage,URLLC,0.98,Strongest-m by RSRP (size-matched),0.9131949095780308,1.9172136637642332
+1,high_blockage,URLLC,0.98,Model top-k (size-matched),0.9652377762893503,1.914166108506363
+1,high_blockage,eMBB,0.95,ACC-HD conformal list,0.9495423085510158,1.1982213291657364
+1,high_blockage,eMBB,0.95,Strongest-m by RSRP (size-matched),0.8663020019349558,1.2001934955719282
+1,high_blockage,eMBB,0.95,Model top-k (size-matched),0.9367046215673142,1.1975515368013694
+1,high_blockage,mMTC,0.9,ACC-HD conformal list,0.9001096023868964,1.0084637398770018
+1,high_blockage,mMTC,0.9,Strongest-m by RSRP (size-matched),0.835687754977775,1.0083419594471168
+1,high_blockage,mMTC,0.9,Model top-k (size-matched),0.9171893076782561,1.0082201790172318
+1,non_stationary,URLLC,0.98,ACC-HD conformal list,0.9788500180328713,2.0702251532794063
+1,non_stationary,URLLC,0.98,Strongest-m by RSRP (size-matched),0.9425009016435674,2.0722345303725076
+1,non_stationary,URLLC,0.98,Model top-k (size-matched),0.9718429594518007,2.072723994023391
+1,non_stationary,eMBB,0.95,ACC-HD conformal list,0.9492784509529318,1.348018023503623
+1,non_stationary,eMBB,0.95,Strongest-m by RSRP (size-matched),0.8764537538817512,1.3456433051208672
+1,non_stationary,eMBB,0.95,Model top-k (size-matched),0.9272361931437618,1.347774462643853
+1,non_stationary,mMTC,0.9,ACC-HD conformal list,0.9001451216789462,1.068821165438714
+1,non_stationary,mMTC,0.9,Strongest-m by RSRP (size-matched),0.8116208975217682,1.0689886135298057
+1,non_stationary,mMTC,0.9,Model top-k (size-matched),0.89322393391382,1.067425764679616
+2,source,URLLC,0.98,ACC-HD conformal list,0.9781480241125251,1.5904219691895511
+2,source,URLLC,0.98,Strongest-m by RSRP (size-matched),0.929085733422639,1.589752176825184
+2,source,URLLC,0.98,Model top-k (size-matched),0.9637474882786337,1.5852310783657066
+2,source,eMBB,0.95,ACC-HD conformal list,0.9503014065639652,1.095043536503684
+2,source,eMBB,0.95,Strongest-m by RSRP (size-matched),0.8915606162089752,1.0998660415271266
+2,source,eMBB,0.95,Model top-k (size-matched),0.9465505693235097,1.0955123911587408
+2,source,mMTC,0.9,ACC-HD conformal list,0.8994641661085063,1.012458137977227
+2,source,mMTC,0.9,Strongest-m by RSRP (size-matched),0.8448091091761554,1.0105157401205627
+2,source,mMTC,0.9,Model top-k (size-matched),0.917012726054923,1.0144005358338914
+2,vehicular_fast,URLLC,0.98,ACC-HD conformal list,0.977835961760945,2.359526274127748
+2,vehicular_fast,URLLC,0.98,Strongest-m by RSRP (size-matched),0.9530840893868355,2.357425561712233
+2,vehicular_fast,URLLC,0.98,Model top-k (size-matched),0.977561955793704,2.3564817633806245
+2,vehicular_fast,eMBB,0.95,ACC-HD conformal list,0.949899531145345,1.4481580709979907
+2,vehicular_fast,eMBB,0.95,Strongest-m by RSRP (size-matched),0.8808439383791025,1.4510046885465506
+2,vehicular_fast,eMBB,0.95,Model top-k (size-matched),0.9221701272605493,1.4513060951105157
+2,vehicular_fast,mMTC,0.9,ACC-HD conformal list,0.899791620153308,1.1101808439383791
+2,vehicular_fast,mMTC,0.9,Strongest-m by RSRP (size-matched),0.8259656173252958,1.1105157401205625
+2,vehicular_fast,mMTC,0.9,Model top-k (size-matched),0.889447049192528,1.1104785294336534
+2,high_blockage,URLLC,0.98,ACC-HD conformal list,0.9788710954149669,1.7286427571089327
+2,high_blockage,URLLC,0.98,Strongest-m by RSRP (size-matched),0.9038543506058576,1.7284600864641053
+2,high_blockage,URLLC,0.98,Model top-k (size-matched),0.9591426657736102,1.7325092857577786
+2,high_blockage,eMBB,0.95,ACC-HD conformal list,0.9498569079948852,1.2135419838032029
+2,high_blockage,eMBB,0.95,Strongest-m by RSRP (size-matched),0.8545941667174085,1.2131461974060769
+2,high_blockage,eMBB,0.95,Model top-k (size-matched),0.9291846800219205,1.2150946842842356
+2,high_blockage,mMTC,0.9,ACC-HD conformal list,0.9001172136637642,1.006363027461487
+2,high_blockage,mMTC,0.9,Strongest-m by RSRP (size-matched),0.8307099799062291,1.0064467515070328
+2,high_blockage,mMTC,0.9,Model top-k (size-matched),0.9168620227729404,1.0072421299397187
+2,non_stationary,URLLC,0.98,ACC-HD conformal list,0.978189886135298,2.1426239115874077
+2,non_stationary,URLLC,0.98,Strongest-m by RSRP (size-matched),0.9412257200267917,2.1479403884795714
+2,non_stationary,URLLC,0.98,Model top-k (size-matched),0.9723710649698594,2.141242464835901
+2,non_stationary,eMBB,0.95,ACC-HD conformal list,0.9497913339172549,1.3392498325519089
+2,non_stationary,eMBB,0.95,Strongest-m by RSRP (size-matched),0.8736926168272451,1.3393013550414756
+2,non_stationary,eMBB,0.95,Model top-k (size-matched),0.924777165232624,1.342057808233294
+2,non_stationary,mMTC,0.9,ACC-HD conformal list,0.9006474659522214,1.024968370916127
+2,non_stationary,mMTC,0.9,Strongest-m by RSRP (size-matched),0.8421522661308328,1.0244846319863066
+2,non_stationary,mMTC,0.9,Model top-k (size-matched),0.911326933095185,1.0262335342710427
+3,source,URLLC,0.98,ACC-HD conformal list,0.9787340924313462,1.7194686313909355
+3,source,URLLC,0.98,Strongest-m by RSRP (size-matched),0.9191225720026792,1.719133735208752
+3,source,URLLC,0.98,Model top-k (size-matched),0.9561844161643224,1.7195244474212994
+3,source,eMBB,0.95,ACC-HD conformal list,0.9496818486269256,1.260549229738781
+3,source,eMBB,0.95,Strongest-m by RSRP (size-matched),0.875753516409913,1.2617213663764233
+3,source,eMBB,0.95,Model top-k (size-matched),0.9338580040187542,1.2638144675150704
+3,source,mMTC,0.9,ACC-HD conformal list,0.9008707300736771,1.117297387809779
+3,source,mMTC,0.9,Strongest-m by RSRP (size-matched),0.790020093770931,1.1133623576691225
+3,source,mMTC,0.9,Model top-k (size-matched),0.8919959812458138,1.1184695244474212
+3,vehicular_fast,URLLC,0.98,ACC-HD conformal list,0.9780882212228494,2.252176825184193
+3,vehicular_fast,URLLC,0.98,Strongest-m by RSRP (size-matched),0.9577073964213951,2.2513156635728637
+3,vehicular_fast,URLLC,0.98,Model top-k (size-matched),0.977849009664147,2.2561477370586545
+3,vehicular_fast,eMBB,0.95,ACC-HD conformal list,0.9493302076356329,1.4655726724715339
+3,vehicular_fast,eMBB,0.95,Strongest-m by RSRP (size-matched),0.8853315472203617,1.4635298057602144
+3,vehicular_fast,eMBB,0.95,Model top-k (size-matched),0.9280643000669793,1.4629604822505022
+3,vehicular_fast,mMTC,0.9,ACC-HD conformal list,0.8998145190375599,1.063527229635736
+3,vehicular_fast,mMTC,0.9,Strongest-m by RSRP (size-matched),0.8458189499716626,1.0630635272296358
+3,vehicular_fast,mMTC,0.9,Model top-k (size-matched),0.8983718893296924,1.0646607244062034
+3,high_blockage,URLLC,0.98,ACC-HD conformal list,0.9780829054104339,1.727096822207338
+3,high_blockage,URLLC,0.98,Strongest-m by RSRP (size-matched),0.9092803453151745,1.7287713031182557
+3,high_blockage,URLLC,0.98,Model top-k (size-matched),0.9620823100394433,1.7273200863287936
+3,high_blockage,eMBB,0.95,ACC-HD conformal list,0.949704682457529,1.2774767094927846
+3,high_blockage,eMBB,0.95,Strongest-m by RSRP (size-matched),0.8513669853254582,1.2806734457772635
+3,high_blockage,eMBB,0.95,Model top-k (size-matched),0.9273275284661755,1.28033854959508
+3,high_blockage,mMTC,0.9,ACC-HD conformal list,0.8996316141995981,1.029839249832552
+3,high_blockage,mMTC,0.9,Strongest-m by RSRP (size-matched),0.8251507032819826,1.0291359678499665
+3,high_blockage,mMTC,0.9,Model top-k (size-matched),0.9129604822505023,1.0300736771600805
+3,non_stationary,URLLC,0.98,ACC-HD conformal list,0.9786336235766913,2.181848626925653
+3,non_stationary,URLLC,0.98,Strongest-m by RSRP (size-matched),0.9392498325519089,2.1825519089082386
+3,non_stationary,URLLC,0.98,Model top-k (size-matched),0.9721366376423308,2.1809444072337576
+3,non_stationary,eMBB,0.95,ACC-HD conformal list,0.9496882889381215,1.2934463393271163
+3,non_stationary,eMBB,0.95,Strongest-m by RSRP (size-matched),0.8745942603946623,1.2955587613993509
+3,non_stationary,eMBB,0.95,Model top-k (size-matched),0.9285125457262094,1.2962800762532845
+3,non_stationary,mMTC,0.9,ACC-HD conformal list,0.8998181992153861,1.0179408669026888
+3,non_stationary,mMTC,0.9,Strongest-m by RSRP (size-matched),0.8449430676490288,1.0172232322265813
+3,non_stationary,mMTC,0.9,Model top-k (size-matched),0.9061333843651326,1.0188498708257583
+4,source,URLLC,0.98,ACC-HD conformal list,0.9794597008260773,1.3453895958919402
+4,source,URLLC,0.98,Strongest-m by RSRP (size-matched),0.8950658629158295,1.3515293592319715
+4,source,URLLC,0.98,Model top-k (size-matched),0.9660638535387364,1.3437151149810225
+4,source,eMBB,0.95,ACC-HD conformal list,0.949047937996364,1.2351928045163143
+4,source,eMBB,0.95,Strongest-m by RSRP (size-matched),0.8740311931872549,1.2347143813989092
+4,source,eMBB,0.95,Model top-k (size-matched),0.9301502248588652,1.2361018084393838
+4,source,mMTC,0.9,ACC-HD conformal list,0.899531145344943,0.9906229068988613
+4,source,mMTC,0.9,Strongest-m by RSRP (size-matched),0.8577528466175486,1.0
+4,source,mMTC,0.9,Model top-k (size-matched),0.9296718017414601,1.0
+4,vehicular_fast,URLLC,0.98,ACC-HD conformal list,0.978231748158071,2.315890823844608
+4,vehicular_fast,URLLC,0.98,Strongest-m by RSRP (size-matched),0.9552076356329537,2.315262893503014
+4,vehicular_fast,URLLC,0.98,Model top-k (size-matched),0.9767247153382451,2.31036503683858
+4,vehicular_fast,eMBB,0.95,ACC-HD conformal list,0.9495220118127017,1.3803507276380687
+4,vehicular_fast,eMBB,0.95,Strongest-m by RSRP (size-matched),0.8836387992449614,1.378828472264507
+4,vehicular_fast,eMBB,0.95,Model top-k (size-matched),0.9274493088960604,1.379467819521403
+4,vehicular_fast,mMTC,0.9,ACC-HD conformal list,0.8998964866345979,1.081623333130366
+4,vehicular_fast,mMTC,0.9,Strongest-m by RSRP (size-matched),0.8488095962978749,1.0859769834987518
+4,vehicular_fast,mMTC,0.9,Model top-k (size-matched),0.8972782073920721,1.0808013152286429
+4,high_blockage,URLLC,0.98,ACC-HD conformal list,0.9780977896851976,1.6692565304755527
+4,high_blockage,URLLC,0.98,Strongest-m by RSRP (size-matched),0.9048225050234427,1.6670462156731414
+4,high_blockage,URLLC,0.98,Model top-k (size-matched),0.960549229738781,1.6643670462156732
+4,high_blockage,eMBB,0.95,ACC-HD conformal list,0.9490718591522342,1.2210554013969954
+4,high_blockage,eMBB,0.95,Strongest-m by RSRP (size-matched),0.8549660319586643,1.2196918955123912
+4,high_blockage,eMBB,0.95,Model top-k (size-matched),0.9316811788345613,1.2216534302937518
+4,high_blockage,mMTC,0.9,ACC-HD conformal list,0.8999776735878544,1.0195914266577362
+4,high_blockage,mMTC,0.9,Strongest-m by RSRP (size-matched),0.8290913150256753,1.021042643447198
+4,high_blockage,mMTC,0.9,Model top-k (size-matched),0.910136191114088,1.0195914266577362
+4,non_stationary,URLLC,0.98,ACC-HD conformal list,0.9782987273945077,2.2916610850636303
+4,non_stationary,URLLC,0.98,Strongest-m by RSRP (size-matched),0.9351640991292699,2.2894507702612192
+4,non_stationary,URLLC,0.98,Model top-k (size-matched),0.9724380442062961,2.2879772270596117
+4,non_stationary,eMBB,0.95,ACC-HD conformal list,0.9491236883232864,1.440360571556151
+4,non_stationary,eMBB,0.95,Strongest-m by RSRP (size-matched),0.8780698816700157,1.4393279749944183
+4,non_stationary,eMBB,0.95,Model top-k (size-matched),0.9288624693011833,1.4372348738557714
+4,non_stationary,mMTC,0.9,ACC-HD conformal list,0.9004102478231748,1.0370478901540523
+4,non_stationary,mMTC,0.9,Strongest-m by RSRP (size-matched),0.8397940388479571,1.0388479571332887
+4,non_stationary,mMTC,0.9,Model top-k (size-matched),0.9025452109845947,1.0367967180174147

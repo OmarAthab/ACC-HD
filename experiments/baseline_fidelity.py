@@ -12,15 +12,14 @@ Run:         python experiments/baseline_fidelity.py
 
 Output:
   results/metrics/baseline_fidelity.csv   (reproduced metrics )
-  results/metrics/baseline_fidelity.md    (a short table stub for the manuscript)
+  results/metrics/baseline_fidelity.md    (the same table in Markdown)
 
-Key framing the table encodes (state this in the rebuttal/§5.2):
+What the table contains:
   * B1 (deep-hybrid) is a next-cell PREDICTOR -> compare on accuracy AND HOF.
   * B2 (DDQN) and B3 (Di-HO) are handover-MANAGEMENT controllers -> next-cell
     accuracy is not their design target; their HOF is measured by driving them
     through the identical A3-style execution replay as every other method.
-  * The point of the paper is reliability of the DECISION, so HOF under one common
-    execution model is the fair, apples-to-apples axis.
+  * HOF is measured for every method under one common execution model.
 
 """
 
@@ -79,7 +78,7 @@ def main():
             "reproduced_HOF": _find(ho, ho_name, "hof_rate"),
             "reproduced_HIT_ms": _find(ho, ho_name, "mean_hit_ms"),
             "reproduced_RLF_per_ue": _find(ho, ho_name, "rlf_per_ue"),
-            "reported_in_source": "",           # <- FILL from the cited paper
+            "reported_in_source": "",           # value reported in the cited source, if any
             "notes": ("predictor: compare on accuracy + HOF"
                       if kind == "predictor" else
                       "management/rule: HOF measured via the common execution replay; "
@@ -101,15 +100,13 @@ def main():
         f.write("|---|---|---|---|---|---|\n")
         for r in rows:
             f.write(f"| {r['baseline']} | {r['role']} | {r['reproduced_accuracy']} | "
-                    f"{r['reproduced_HOF']} | _(fill)_ | {r['notes']} |\n")
-        f.write("\nFill 'Reported in source' from each cited paper.\n")
+                    f"{r['reproduced_HOF']} | {r['reported_in_source']} | {r['notes']} |\n")
 
     print("=== baseline fidelity ===")
     for r in rows:
         print(f"  {r['baseline']:34s} role={r['role']:11s} "
               f"acc={r['reproduced_accuracy'] or '-':>6} HOF={r['reproduced_HOF'] or '-'}")
     print(f"\nSaved -> {MET/'baseline_fidelity.csv'} and .md")
-    print("Fill 'reported_in_source' from the cited papers, then cite this table in §5.2.")
 
 
 if __name__ == "__main__":

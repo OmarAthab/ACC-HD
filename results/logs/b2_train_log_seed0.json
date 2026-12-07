@@ -1,0 +1,132 @@
+{
+ "seed": 0,
+ "minutes": 4.488698502381642,
+ "log": [
+  {
+   "epoch": 1,
+   "eps": 1.0,
+   "train_reward": -3.2189341914131773,
+   "train_ho_per_ue": 2827.222222222222,
+   "val_reward": -0.12439876871456017,
+   "val_ho_per_ue": 113.27777777777777,
+   "updates": 2928
+  },
+  {
+   "epoch": 2,
+   "eps": 0.81,
+   "train_reward": -2.654964815821007,
+   "train_ho_per_ue": 2718.311111111111,
+   "val_reward": -0.12497834726050192,
+   "val_ho_per_ue": 120.72222222222223,
+   "updates": 5912
+  },
+  {
+   "epoch": 3,
+   "eps": 0.62,
+   "train_reward": -2.0885682237549554,
+   "train_ho_per_ue": 2420.9777777777776,
+   "val_reward": -0.0985674442385574,
+   "val_ho_per_ue": 101.16666666666667,
+   "updates": 8896
+  },
+  {
+   "epoch": 4,
+   "eps": 0.43000000000000005,
+   "train_reward": -1.5007165409959708,
+   "train_ho_per_ue": 1934.088888888889,
+   "val_reward": -0.09234681828348552,
+   "val_ho_per_ue": 103.88888888888889,
+   "updates": 11880
+  },
+  {
+   "epoch": 5,
+   "eps": 0.24,
+   "train_reward": -0.8807954276428359,
+   "train_ho_per_ue": 1249.6222222222223,
+   "val_reward": -0.08542501605299453,
+   "val_ho_per_ue": 109.05555555555556,
+   "updates": 14864
+  },
+  {
+   "epoch": 6,
+   "eps": 0.050000000000000044,
+   "train_reward": -0.2519653878415806,
+   "train_ho_per_ue": 383.2888888888889,
+   "val_reward": -0.08288145130672679,
+   "val_ho_per_ue": 121.44444444444444,
+   "updates": 17848
+  },
+  {
+   "epoch": 7,
+   "eps": 0.05,
+   "train_reward": -0.24374263452203423,
+   "train_ho_per_ue": 388.8,
+   "val_reward": -0.08753353844009655,
+   "val_ho_per_ue": 139.27777777777777,
+   "updates": 20832
+  },
+  {
+   "epoch": 8,
+   "eps": 0.05,
+   "train_reward": -0.24289643796366667,
+   "train_ho_per_ue": 397.93333333333334,
+   "val_reward": -0.09030871255183268,
+   "val_ho_per_ue": 142.72222222222223,
+   "updates": 23816
+  },
+  {
+   "epoch": 9,
+   "eps": 0.05,
+   "train_reward": -0.2428511836080811,
+   "train_ho_per_ue": 398.0888888888889,
+   "val_reward": -0.09228974741383106,
+   "val_ho_per_ue": 150.0,
+   "updates": 26800
+  },
+  {
+   "epoch": 10,
+   "eps": 0.05,
+   "train_reward": -0.2435146603270553,
+   "train_ho_per_ue": 402.44444444444446,
+   "val_reward": -0.09294569489695428,
+   "val_ho_per_ue": 146.83333333333334,
+   "updates": 29784
+  },
+  {
+   "epoch": 11,
+   "eps": 0.05,
+   "train_reward": -0.2404202458823512,
+   "train_ho_per_ue": 399.35555555555555,
+   "val_reward": -0.09784190116786501,
+   "val_ho_per_ue": 156.72222222222223,
+   "updates": 32768
+  },
+  {
+   "epoch": 12,
+   "eps": 0.05,
+   "train_reward": -0.24447523449986755,
+   "train_ho_per_ue": 407.0,
+   "val_reward": -0.09704783129471256,
+   "val_ho_per_ue": 158.22222222222223,
+   "updates": 35752
+  },
+  {
+   "epoch": 13,
+   "eps": 0.05,
+   "train_reward": -0.23927373994771023,
+   "train_ho_per_ue": 398.84444444444443,
+   "val_reward": -0.09479881195029198,
+   "val_ho_per_ue": 158.0,
+   "updates": 38736
+  },
+  {
+   "epoch": 14,
+   "eps": 0.05,
+   "train_reward": -0.24117075949019537,
+   "train_ho_per_ue": 398.75555555555553,
+   "val_reward": -0.10095581818976161,
+   "val_ho_per_ue": 167.38888888888889,
+   "updates": 41720
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+comparison,metric,diff_pooled,boot_ci_lo,boot_ci_hi,boot_p,boot_p_holm
+"ACC-HD (online, delayed) - B0: A3 with CHO list of the 2 strongest cells",hof_rate,0.0009617696561673479,0.0,0.002187718470890405,0.0945,0.184
+"ACC-HD (online, delayed) - B0: A3 with CHO list of the 2 strongest cells",rlf_per_ue,-0.37142857142857144,-0.8857142857142857,0.1428571428571428,0.151,0.302
+"ACC-HD (online, delayed) - B0: A3 with CHO list of the 2 strongest cells",mean_hit_ms,-1.9956659280416886,-3.024313464822063,-0.9577103944114332,0.0,0.0
+"ACC-HD (online, delayed) - B0: A3 with CHO list of the 2 strongest cells",outage_time_frac,0.003875227250980766,0.0027652856186010932,0.004989953114534491,0.0,0.0
+"ACC-HD (online, delayed) - B0: A3 with CHO list of the 2 strongest cells",late_ho_frac,-0.036915577505231445,-0.05423443122572849,-0.018647852176407607,0.0005,0.0005
+"ACC-HD (online, delayed) - B0: A3 with CHO list of the 2 strongest cells",ho_per_ue,0.37142857142856656,-1.0432142857142872,1.7142857142857153,0.59,1.0
+"ACC-HD (online, delayed) - B0: A3 with CHO list of the 2 strongest cells",return5s_frac,-0.03180936624969463,-0.044436737243705685,-0.01863656082446163,0.0,0.0
+"ACC-HD (online, delayed) - B0: A3 with CHO list of the 3 strongest cells",hof_rate,0.0009617696561673479,0.0,0.0022053553411072835,0.092,0.184
+"ACC-HD (online, delayed) - B0: A3 with CHO list of the 3 strongest cells",rlf_per_ue,-0.37142857142857144,-0.8999999999999999,0.15714285714285703,0.164,0.302
+"ACC-HD (online, delayed) - B0: A3 with CHO list of the 3 strongest cells",mean_hit_ms,-1.9956659280416886,-3.012294675369421,-0.9714281091048556,0.0,0.0
+"ACC-HD (online, delayed) - B0: A3 with CHO list of the 3 strongest cells",outage_time_frac,0.003875227250980766,0.002755477944694285,0.004937326571619945,0.0,0.0
+"ACC-HD (online, delayed) - B0: A3 with CHO list of the 3 strongest cells",late_ho_frac,-0.036915577505231445,-0.05516537187282229,-0.017989772919193164,0.0,0.0
+"ACC-HD (online, delayed) - B0: A3 with CHO list of the 3 strongest cells",ho_per_ue,0.37142857142856656,-1.0289285714285747,1.7428571428571473,0.5995,1.0
+"ACC-HD (online, delayed) - B0: A3 with CHO list of the 3 strongest cells",return5s_frac,-0.03180936624969463,-0.044342950994684126,-0.019371692641901125,0.0,0.0

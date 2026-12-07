@@ -64,7 +64,7 @@ def fit_temperature(logits, labels):
 
 
 def fit_temperature_ece(logits, labels, logits_val=None, labels_val=None, n_bins=15):
-    """Robust post-hoc temperature that NEVER worsens calibration on unseen data.
+    """Guarded post-hoc temperature: accepted only if it lowers the validation ECE.
 
     Two-step, generalisation-safe procedure:
       1. Fit T>0 by minimising NLL on the calibration set (the classic, smooth,

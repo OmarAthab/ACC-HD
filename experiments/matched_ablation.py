@@ -71,7 +71,7 @@ def main():
     if not FIG.exists():
         raise SystemExit(f"missing {FIG} - run experiments/run_all.py first.")
     d = load_arrays(FIG)
-    pte = d["ho_pred_proposed"]; sets = d["coca_sets"]; y = d["y_test"]
+    pte = d["ho_pred_proposed"]; sets = d["acc_sets"]; y = d["y_test"]
     sinr = d["ho_sinr"]; serv = d["ho_serv"]; ue = d["ho_ue"]
     gate = d["ho_conf"].astype(bool)                     # the proposed confidence gate
     print(f"mean conformal set size |C| = {sets.sum(1).mean():.2f}  "

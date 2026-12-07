@@ -41,7 +41,7 @@ def ece(probs, labels) -> float:
 
 def adaptive_ece(probs, labels, n_bins=15) -> float:
     """Adaptive ECE (ACE): calibration error with EQUAL-MASS (quantile) bins
-    instead of equal-width bins, so it is robust to the confidence histogram
+    instead of equal-width bins, so it is less sensitive to the confidence histogram
     shape. Complementary to ECE (Nixon et al.; sources.md #36)."""
     probs = np.asarray(probs); labels = np.asarray(labels)
     conf = probs.max(axis=1)

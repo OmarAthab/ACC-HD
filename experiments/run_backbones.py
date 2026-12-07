@@ -23,9 +23,8 @@ split conformal -> confidence-aware policy -> handover KPIs):
     execution replay used in the paper.
 
 Output:  results/backbones/backbone_compare.csv   (one row per backbone)
-Reading it: if coverage/ECE/HOF hold across GRU, Transformer and MLP, the
-backbone-agnostic claim is demonstrated; if the guard fires (T != 1) on the
-over-parameterised Transformer, that STRENGTHENS the calibration layer.
+It reports, per backbone, coverage, ECE and HOF, and whether the temperature guard
+accepted a temperature (T != 1).
 
 
 """
@@ -238,10 +237,7 @@ def main():
         for r in rows:
             w.writerow(r)
     print(f"\nSaved -> {out_csv}")
-    print("\nInterpretation:")
-    print("  * coverage/ECE/HOF similar across backbones  -> backbone-agnostic claim demonstrated.")
-    print("  * guard_fired=1 (T!=1) on the Transformer    -> calibration layer is a NEEDED")
-    print("                                                  ")
+    print("Columns: coverage, ECE, HOF and guard_fired (1 if the temperature guard accepted T != 1).")
 
 
 if __name__ == "__main__":

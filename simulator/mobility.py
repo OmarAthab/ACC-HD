@@ -58,11 +58,15 @@ def generate_ue_trajectory(rng, scenario) -> tuple:
                    + np.sqrt(1 - alpha ** 2) * rng.normal(0, 0.3))
 
         pos = pos + speed * m.time_step_s * np.array([np.cos(heading), np.sin(heading)])
-        for d in range(2):   # reflect at the area edges
-            if pos[d] < 0:
-                pos[d] = -pos[d]; heading = np.pi - heading; mean_heading = heading
-            elif pos[d] > area:
-                pos[d] = 2 * area - pos[d]; heading = np.pi - heading; mean_heading = heading
+        for d in range(2):   # specular reflection at the area edges
+            # x-wall (d = 0): the x-component flips -> heading' = pi - heading
+            # y-wall (d = 1): the y-component flips -> heading' = -heading
+            # (an earlier version used pi - heading for both walls, which leaves the
+            #  y-component unchanged and traps UEs along the y-edges)
+            if pos[d] < 0 or pos[d] > area:
+                pos[d] = -pos[d] if pos[d] < 0 else 2 * area - pos[d]
+                heading = (np.pi - heading) if d == 0 else -heading
+                mean_heading = heading
 
         positions[t] = pos
         regimes[t] = (STATIONARY if speed < 0.5 else

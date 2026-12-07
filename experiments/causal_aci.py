@@ -133,8 +133,7 @@ def main():
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys())); w.writeheader()
         for r in rows: w.writerow(r)
     print(f"\nSaved -> {OUT/'causal_aci.csv'}")
-    print("Report coverage at the realistic delay (not delay=0). If it drops, restate the claim and show")
-    print("which gamma / DtACI recovers nominal coverage under the real feedback delay.")
+    print("Coverage is reported at the realistic feedback delay and, for reference, at delay 0.")
 
 
 if __name__ == "__main__":

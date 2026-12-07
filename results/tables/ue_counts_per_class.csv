@@ -1,0 +1,91 @@
+seed,split,class,n_ue,n_windows
+0,calibration,URLLC,5,14930
+0,calibration,eMBB,4,11944
+0,calibration,mMTC,4,11944
+0,validation,URLLC,8,23888
+0,validation,eMBB,7,20902
+0,validation,mMTC,3,8958
+0,test: source,URLLC,5,14930
+0,test: source,eMBB,5,14930
+0,test: source,mMTC,4,11944
+0,test: vehicular_fast,URLLC,6,17916
+0,test: vehicular_fast,eMBB,16,47776
+0,test: vehicular_fast,mMTC,8,23888
+0,test: high_blockage,URLLC,12,35832
+0,test: high_blockage,eMBB,8,23888
+0,test: high_blockage,mMTC,10,29860
+0,test: non_stationary,URLLC,9,26874
+0,test: non_stationary,eMBB,10,29860
+0,test: non_stationary,mMTC,11,32846
+1,calibration,URLLC,5,14930
+1,calibration,eMBB,4,11944
+1,calibration,mMTC,4,11944
+1,validation,URLLC,6,17916
+1,validation,eMBB,5,14930
+1,validation,mMTC,7,20902
+1,test: source,URLLC,6,17916
+1,test: source,eMBB,4,11944
+1,test: source,mMTC,4,11944
+1,test: vehicular_fast,URLLC,11,32846
+1,test: vehicular_fast,eMBB,12,35832
+1,test: vehicular_fast,mMTC,7,20902
+1,test: high_blockage,URLLC,10,29860
+1,test: high_blockage,eMBB,9,26874
+1,test: high_blockage,mMTC,11,32846
+1,test: non_stationary,URLLC,13,38818
+1,test: non_stationary,eMBB,11,32846
+1,test: non_stationary,mMTC,6,17916
+2,calibration,URLLC,5,14930
+2,calibration,eMBB,5,14930
+2,calibration,mMTC,3,8958
+2,validation,URLLC,6,17916
+2,validation,eMBB,8,23888
+2,validation,mMTC,4,11944
+2,test: source,URLLC,4,11944
+2,test: source,eMBB,5,14930
+2,test: source,mMTC,5,14930
+2,test: vehicular_fast,URLLC,11,32846
+2,test: vehicular_fast,eMBB,10,29860
+2,test: vehicular_fast,mMTC,9,26874
+2,test: high_blockage,URLLC,11,32846
+2,test: high_blockage,eMBB,11,32846
+2,test: high_blockage,mMTC,8,23888
+2,test: non_stationary,URLLC,8,23888
+2,test: non_stationary,eMBB,13,38818
+2,test: non_stationary,mMTC,9,26874
+3,calibration,URLLC,6,17916
+3,calibration,eMBB,2,5972
+3,calibration,mMTC,5,14930
+3,validation,URLLC,6,17916
+3,validation,eMBB,6,17916
+3,validation,mMTC,6,17916
+3,test: source,URLLC,6,17916
+3,test: source,eMBB,4,11944
+3,test: source,mMTC,4,11944
+3,test: vehicular_fast,URLLC,7,20902
+3,test: vehicular_fast,eMBB,10,29860
+3,test: vehicular_fast,mMTC,13,38818
+3,test: high_blockage,URLLC,9,26874
+3,test: high_blockage,eMBB,11,32846
+3,test: high_blockage,mMTC,10,29860
+3,test: non_stationary,URLLC,10,29860
+3,test: non_stationary,eMBB,13,38818
+3,test: non_stationary,mMTC,7,20902
+4,calibration,URLLC,5,14930
+4,calibration,eMBB,6,17916
+4,calibration,mMTC,2,5972
+4,validation,URLLC,6,17916
+4,validation,eMBB,9,26874
+4,validation,mMTC,3,8958
+4,test: source,URLLC,3,8958
+4,test: source,eMBB,7,20902
+4,test: source,mMTC,4,11944
+4,test: vehicular_fast,URLLC,8,23888
+4,test: vehicular_fast,eMBB,11,32846
+4,test: vehicular_fast,mMTC,11,32846
+4,test: high_blockage,URLLC,10,29860
+4,test: high_blockage,eMBB,14,41804
+4,test: high_blockage,mMTC,6,17916
+4,test: non_stationary,URLLC,10,29860
+4,test: non_stationary,eMBB,12,35832
+4,test: non_stationary,mMTC,8,23888

@@ -29,7 +29,7 @@ from common.io_utils import load_arrays, save_table, save_arrays, ensure_dir
 from models.train import train_model, predict_probs
 from models.heads import focal_loss
 from models.hpo import search_hyperparams
-from models.coca_hd import build_coca
+from models.evidential_gru import build_evidential
 from models.calibration import fit_temperature, fit_temperature_ece, apply_temperature
 from models import conformal as cf
 from models.policy import decide_actions, tune_thresholds, action_summary, HO, HOLD
@@ -155,13 +155,13 @@ def main():
     sm, sm_loss, _ = build_softmax(F, K, HID, DROP)
     sm, hist = _fit(sm, sm_loss, Xtr, ytr, Xva, yva, "backbone", False, hp)
     smca = predict_probs(sm, Xca)
-    figdata["coca_loss"] = np.array(hist["loss"])
+    figdata["train_loss"] = np.array(hist["loss"])
 
     # ------------- PROPOSED ACC-HD = CE backbone + uncertainty layer ----------
     prop = sm                               # proposed shares the calibrated backbone
     lg_ca = np.log(np.clip(smca, 1e-12, 1))
     lg_va = np.log(np.clip(predict_probs(sm, Xva), 1e-12, 1))
-    # Robust temperature: fit by NLL on calib, accept it only if it improves ECE on
+    # Guarded temperature: fit by NLL on calib, accept it only if it improves ECE on
     # the DISJOINT validation split, else T=1. On an already well-calibrated backbone
     # this returns T=1 (no scaling), so the proposed is NEVER worse-calibrated than
     # the uncalibrated softmax. No test leakage (guard uses val, not test).
@@ -175,9 +175,7 @@ def main():
 
     # ------------- focal-backbone ABLATION (documented negative result) --------
     # Same architecture and the SAME ECE-guarded temperature, trained with focal
-    # loss instead of cross-entropy. Reported in the in-distribution table so the
-    # manuscript can state, with evidence, why the proposed backbone uses
-    # cross-entropy (focal did not improve calibration here).
+    # loss instead of cross-entropy; reported in the in-distribution table.
     print("--- training focal-backbone ablation ---")
     set_all_seeds(CFG.seed)
     prop_focal = SoftmaxGRU(F, K, HID, DROP)
@@ -201,7 +199,7 @@ def main():
     ev = None
     try:
         set_all_seeds(CFG.seed)
-        ev, evl, edl = build_coca(F, K, HID, DROP)
+        ev, evl, edl = build_evidential(F, K, HID, DROP)
         ev, _ = _fit(ev, evl, Xtr, ytr, Xva, yva, "evidential", edl, hp)
     except Exception as e:
         print(f"  (evidential ablation skipped: {e})"); ev = None
@@ -221,7 +219,7 @@ def main():
     act = decide_actions(pte.max(1), sets.sum(1), **thr)
     r = _pred_row("ACC-HD (proposed)", pte, yte, sets)
     r["policy"] = action_summary(act); rows.append(r)
-    figdata.update(coca_probs=pte, coca_sets=sets, y_test=yte, cls_test=clste)
+    figdata.update(acc_probs=pte, acc_sets=sets, y_test=yte, cls_test=clste)
 
     # top-k accuracy (operationally relevant: true cell within the candidate set)
     topk = {f"top{k}": _topk_acc(pte, yte, k) for k in (1, 2, 3, 5)}

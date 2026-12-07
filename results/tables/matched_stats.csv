@@ -1,0 +1,10 @@
+comparison,comparator_mean_prepared,hof_diff_seed_mean,hof_diff_seed_ci_lo,hof_diff_seed_ci_hi,paired_t_p,hof_diff_pooled,boot_ci_lo,boot_ci_hi,boot_p,boot_p_holm,paired_t_p_holm
+"ACC-HD (online, delayed) - Confidence-only (1 target)",1,-0.00166288,-0.00405267,0.000726918,0.125538,-0.00174571,-0.0029286,-0.000620712,0,0,1
+"ACC-HD (online, delayed) - Fixed top-2",2,0.000759468,-0.000593434,0.00211237,0.194097,0.000817661,0,0.00217337,0.271,1,1
+"ACC-HD (online, delayed) - Fixed top-3",3,0.000759468,-0.000593434,0.00211237,0.194097,0.000817661,0,0.00211416,0.249,1,1
+"ACC-HD (online, delayed) - Fixed top-4",4,0.000759468,-0.000593434,0.00211237,0.194097,0.000817661,0,0.00213904,0.243,1,1
+"ACC-HD (online, delayed) - Fixed top-5",5,0.000759468,-0.000593434,0.00211237,0.194097,0.000817661,0,0.00214421,0.2465,1,1
+"ACC-HD (online, delayed) - Fixed top-6",6,0.000759468,-0.000593434,0.00211237,0.194097,0.000817661,0,0.00214784,0.2465,1,1
+"ACC-HD (online, delayed) - Fixed top-8",8,0.000759468,-0.000593434,0.00211237,0.194097,0.000817661,0,0.00216628,0.253,1,1
+"ACC-HD (online, delayed) - Heuristic risk list",1.82357,0.000759468,-0.000593434,0.00211237,0.194097,0.000817661,0,0.00216512,0.2505,1,1
+"ACC-HD (online, delayed) - Random top-k mixture",1.87065,0.000759468,-0.000593434,0.00211237,0.194097,0.000817661,0,0.00216751,0.265,1,1

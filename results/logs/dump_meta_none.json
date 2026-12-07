@@ -1,0 +1,24 @@
+{
+  "seeds": [],
+  "b2_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "hp": {
+    "hidden": 128,
+    "dropout": 0.2736721739632779,
+    "lr": 0.0019057774888244095,
+    "weight_decay": 0.0006398685091392984,
+    "batch": 128
+  },
+  "backbone": "",
+  "load": "",
+  "profile": "full",
+  "torch": "2.15.0+cu132",
+  "device": "cpu",
+  "gpu": "",
+  "smoke": false
+}

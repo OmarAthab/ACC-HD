@@ -70,7 +70,7 @@ def main():
         # proposed uses its confidence gate + sets; everyone else single-target no gate
         if name == "proposed":
             k = compute_ho_kpis(sinr, serv, ue, probs, confident=d["ho_conf"].astype(bool),
-                                cand_sets=d["coca_sets"], y_true=y)
+                                cand_sets=d["acc_sets"], y_true=y)
         else:
             k = compute_ho_kpis(sinr, serv, ue, probs)
         rows.append({"method": name,
@@ -87,9 +87,8 @@ def main():
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys())); w.writeheader()
         for r in rows: w.writerow(r)
     print(f"\nSaved -> {OUT/'baseline_diagnosis.csv'}")
-    print("Use this to explain in the paper that the rule/RL baselines' high HOF follows from committing")
-    print("many handovers to targets that do not become servable in the arrival window under the common")
-    print("execution model (B0 = reactive A3/CHO anchor), not from a crippled baseline or simulator bug.")
+    print("Diagnostic: committed handovers whose target does not become servable within the arrival")
+    print("window, per method, under the common execution model (B0 = reactive A3/CHO reference).")
 
 
 if __name__ == "__main__":

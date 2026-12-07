@@ -3,9 +3,8 @@ config.py
 =========
 ALL adjustable parameters for the whole project live in this one file.
 
-Beginner tip: to change the experiment (make it bigger/smaller, faster/slower),
-edit the numbers here and re-run. You should not need to edit any other file
-to change the size or settings of a run.
+The size and settings of a run are changed here only; no other file needs to be
+edited for that.
 
 Everything is grouped into small dataclasses by topic.
 """
@@ -44,8 +43,9 @@ class ProgressConfig:
 @dataclass
 class NetworkConfig:
     # Standard 3GPP hexagonal 19-site cluster with the Urban Micro inter-site
-    # distance (TR 38.901): ISD = 200 m. The 19-cell cluster spans ~1.2 km; the
-    # coverage area gives the UEs room to roam around it. Single-sector (omni) cells.
+    # distance (TR 38.901): ISD = 200 m. The 19 sites span about 0.8 km inside the
+    # 1.2 km x 1.2 km coverage area, which gives the UEs room to roam around them.
+    # Three-sector sites (TR 38.901 antenna element pattern; see ChannelConfig).
     num_cells: int = 19             # 3GPP 19-site hexagonal cluster (centre + rings 6, 12)
     area_size_m: float = 1200.0     # square coverage area side length, in metres
     inter_site_distance_m: float = 200.0   # 3GPP Urban Micro ISD (TR 38.901)
@@ -307,3 +307,7 @@ for _ev, _obj, _attr, _cast in [
             setattr(_obj, _attr, _cast(_v))
         except ValueError:
             pass
+
+# --- data folder override (revision: alternative feature sets in a separate folder)
+if _os_cfg.environ.get("UA_DATA_DIR"):
+    CFG.data_dir = Path(_os_cfg.environ["UA_DATA_DIR"])

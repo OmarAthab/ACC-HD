@@ -1,0 +1,168 @@
+{
+ "seed": 2,
+ "minutes": 5.747021675109863,
+ "log": [
+  {
+   "epoch": 1,
+   "eps": 1.0,
+   "train_reward": -3.209228472103134,
+   "train_ho_per_ue": 2823.4444444444443,
+   "val_reward": -0.1200152688619778,
+   "val_ho_per_ue": 119.61111111111111,
+   "updates": 2928
+  },
+  {
+   "epoch": 2,
+   "eps": 0.81,
+   "train_reward": -2.6546479547595494,
+   "train_ho_per_ue": 2724.4444444444443,
+   "val_reward": -0.11463120466963658,
+   "val_ho_per_ue": 123.22222222222223,
+   "updates": 5912
+  },
+  {
+   "epoch": 3,
+   "eps": 0.62,
+   "train_reward": -2.084544098501515,
+   "train_ho_per_ue": 2428.711111111111,
+   "val_reward": -0.09980638187060922,
+   "val_ho_per_ue": 113.0,
+   "updates": 8896
+  },
+  {
+   "epoch": 4,
+   "eps": 0.43000000000000005,
+   "train_reward": -1.4893021325465643,
+   "train_ho_per_ue": 1933.2444444444445,
+   "val_reward": -0.09548912699303667,
+   "val_ho_per_ue": 101.44444444444444,
+   "updates": 11880
+  },
+  {
+   "epoch": 5,
+   "eps": 0.24,
+   "train_reward": -0.8769050025286546,
+   "train_ho_per_ue": 1240.6444444444444,
+   "val_reward": -0.08814003217852807,
+   "val_ho_per_ue": 100.5,
+   "updates": 14864
+  },
+  {
+   "epoch": 6,
+   "eps": 0.050000000000000044,
+   "train_reward": -0.24880932685756812,
+   "train_ho_per_ue": 379.5111111111111,
+   "val_reward": -0.08743552294577671,
+   "val_ho_per_ue": 122.88888888888889,
+   "updates": 17848
+  },
+  {
+   "epoch": 7,
+   "eps": 0.05,
+   "train_reward": -0.24408787015669042,
+   "train_ho_per_ue": 388.4,
+   "val_reward": -0.08857513946681107,
+   "val_ho_per_ue": 137.5,
+   "updates": 20832
+  },
+  {
+   "epoch": 8,
+   "eps": 0.05,
+   "train_reward": -0.24357141103636554,
+   "train_ho_per_ue": 394.8222222222222,
+   "val_reward": -0.08686531649664161,
+   "val_ho_per_ue": 139.55555555555554,
+   "updates": 23816
+  },
+  {
+   "epoch": 9,
+   "eps": 0.05,
+   "train_reward": -0.24273174822437008,
+   "train_ho_per_ue": 396.4888888888889,
+   "val_reward": -0.09191421831607206,
+   "val_ho_per_ue": 146.66666666666666,
+   "updates": 26800
+  },
+  {
+   "epoch": 10,
+   "eps": 0.05,
+   "train_reward": -0.23966888066005024,
+   "train_ho_per_ue": 397.53333333333336,
+   "val_reward": -0.08557128655373333,
+   "val_ho_per_ue": 147.0,
+   "updates": 29784
+  },
+  {
+   "epoch": 11,
+   "eps": 0.05,
+   "train_reward": -0.24661188039408222,
+   "train_ho_per_ue": 405.6,
+   "val_reward": -0.08951786440257,
+   "val_ho_per_ue": 153.72222222222223,
+   "updates": 32768
+  },
+  {
+   "epoch": 12,
+   "eps": 0.05,
+   "train_reward": -0.24140297471677968,
+   "train_ho_per_ue": 401.9555555555556,
+   "val_reward": -0.09200110873617087,
+   "val_ho_per_ue": 147.5,
+   "updates": 35752
+  },
+  {
+   "epoch": 13,
+   "eps": 0.05,
+   "train_reward": -0.2396766665101158,
+   "train_ho_per_ue": 397.06666666666666,
+   "val_reward": -0.08848588532421924,
+   "val_ho_per_ue": 142.88888888888889,
+   "updates": 38736
+  },
+  {
+   "epoch": 14,
+   "eps": 0.05,
+   "train_reward": -0.23812885302889372,
+   "train_ho_per_ue": 392.75555555555553,
+   "val_reward": -0.09407823098139041,
+   "val_ho_per_ue": 152.16666666666666,
+   "updates": 41720
+  },
+  {
+   "epoch": 15,
+   "eps": 0.05,
+   "train_reward": -0.24211115799411478,
+   "train_ho_per_ue": 401.9555555555556,
+   "val_reward": -0.09399533959761795,
+   "val_ho_per_ue": 155.16666666666666,
+   "updates": 44704
+  },
+  {
+   "epoch": 16,
+   "eps": 0.05,
+   "train_reward": -0.24144178659416288,
+   "train_ho_per_ue": 402.3333333333333,
+   "val_reward": -0.09276040821303404,
+   "val_ho_per_ue": 152.83333333333334,
+   "updates": 47688
+  },
+  {
+   "epoch": 17,
+   "eps": 0.05,
+   "train_reward": -0.24259127799309468,
+   "train_ho_per_ue": 400.44444444444446,
+   "val_reward": -0.09480770366468944,
+   "val_ho_per_ue": 153.72222222222223,
+   "updates": 50672
+  },
+  {
+   "epoch": 18,
+   "eps": 0.05,
+   "train_reward": -0.24212619421877674,
+   "train_ho_per_ue": 404.0888888888889,
+   "val_reward": -0.09304549443069221,
+   "val_ho_per_ue": 154.61111111111111,
+   "updates": 53656
+  }
+ ]
+}
